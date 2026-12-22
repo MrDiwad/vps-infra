@@ -1,0 +1,7 @@
+[Unit]
+Description=Service which turns on script generating raport
+
+[Service]
+Type=oneshot
+User=dawid
+ExecStart=/home/dawid/vps-infra/scripts/attack-report.sh
